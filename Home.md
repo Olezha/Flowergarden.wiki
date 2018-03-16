@@ -10,8 +10,8 @@
 +--------------+      |      +-------------+    |   +----------------+
 |id            |      |      |id           |    |   |freshness       |
 |price         |      |      |freshness    +----+   +----------------+
-|name          |      |      |price        |
-|assemblePrice |      |      |length       |
+|name          |      |      |length       |
+|assemblePrice |      |      |price        |
 |flowers       +------+      +-+----+----+-+
 |price         |               ^    ^    ^
 +--------------+      +--------+    |    +--------+
