@@ -1,1 +1,1 @@
-551. UnsupportedOperationException [FreshnessInteger.java](https://github.com/Olezha/Flowergarden/blob/master/src/main/java/com/flowergarden/model/property/FreshnessInteger.java) Сan not reduce the freshness 0
+551. UnsupportedOperationException [FreshnessInteger.java](https://github.com/Olezha/Flowergarden/blob/lesson/10/src/main/java/com/flowergarden/model/property/FreshnessInteger.java) Сan not reduce the freshness 0
